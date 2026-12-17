@@ -125,7 +125,7 @@ function initTerminal() {
     { text: 'mal --whoami', delay: 500, type: 'input' },
     { text: 'Francisco Maldonado: Product Designer & Divulgador.', delay: 800, type: 'info' },
     { text: 'mal --experience', delay: 500, type: 'input' },
-    { text: 'Collaborated with: Deuna!, KFC, Banco Pichincha, etc.', delay: 800, type: 'info' },
+    { text: 'Collaborated with: Deuna!, KFC, the financial sector, etc.', delay: 800, type: 'info' },
     { text: 'mal --specialty', delay: 500, type: 'input' },
     { text: 'UX/UI Strategy, Systemic Design, Mentorship.', delay: 800, type: 'success' },
     { text: 'mal --latest-post', delay: 500, type: 'input' },
